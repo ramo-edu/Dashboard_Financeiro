@@ -1,0 +1,19 @@
+# Extratos e dados reais nunca vão para o GitHub.
+/dados/
+*.xls
+*.xlsx
+*.xlsm
+*.ofx
+*.csv
+*.pdf
+!/exemplo/extrato_exemplo.xlsx
+!/categorias.csv
+
+# Credenciais
+.env
+.streamlit/secrets.toml
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/

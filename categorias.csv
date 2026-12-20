@@ -1,0 +1,14 @@
+contem;tipo;categoria
+APORTE;entrada;Aportes de sócios
+MERCADO PAGO;entrada;Vendas
+ESTORNO;saida;Devoluções
+TARIFA;saida;Tarifas bancárias
+HOSPEDAGEM;saida;Infraestrutura
+SERVIDOR;saida;Infraestrutura
+DOMINIO;saida;Infraestrutura
+CONTABILIDADE;saida;Contabilidade
+SIMPLES NACIONAL;saida;Impostos
+ANUNCIOS;saida;Marketing
+FERRAMENTA;saida;Ferramentas
+PRO LABORE;saida;Pró-labore
+FREELANCER;saida;Produção de conteúdo
